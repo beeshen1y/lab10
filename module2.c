@@ -10,11 +10,11 @@ return -1;
 }
 
 int move_task(Task *tasks, int count, int task_id, const char *new_status) {
-if (tasks == NULL count <= 0) {
+if (tasks == NULL || count <= 0) {
 printf("[Ошибка] Список задач пуст.\n");
 return 0;
 }
-if (new_status == NULL status_rank(new_status) == -1) {
+if (new_status == NULL || status_rank(new_status) == -1) {
 printf("[Ошибка] Недопустимая колонка '%s'. Используйте: ToDo, Work или Done.\n",
 new_status ? new_status : "NULL");
 return 0;
