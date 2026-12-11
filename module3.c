@@ -22,7 +22,7 @@ static int parse_date(const char *date_str, int *year, int *month, int *day) {
     if (*year < 1970 || *year > 2100 || *month < 1 || *month > 12 || *day < 1 || *day > 31) {
         return 0;
     }
-    return 1; // Дата корректна
+    return 1;
 }
 
 // Сравнивает две даты: возвращает < 0 (d1 раньше), 0 (равны) или > 0 (d1 позже)
@@ -80,7 +80,7 @@ void show_tasks_by_priority(const Task *tasks, int count) {
                    copy[i].id, copy[i].priority, copy[i].title, copy[i].status, copy[i].deadline);
         }
     }
-    free(copy); // Обязательно освобождаем выделенную память
+    free(copy);
 }
 
 // Выводит задачи, отсортированные по сроку выполнения (дедлайну)
@@ -116,7 +116,7 @@ void show_tasks_by_deadline(const Task *tasks, int count) {
                    copy[i].id, copy[i].deadline, copy[i].title, copy[i].status, copy[i].priority);
         }
     }
-    free(copy); // Освобождаем память
+    free(copy);
 }
 
 // Ищет и выводит невыполненные задачи, срок которых уже прошёл
