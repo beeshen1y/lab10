@@ -19,11 +19,11 @@ static int utf8_strlen(const char *s) {
 // Печатает текст в ячейке и добивает её пробелами справа до фиксированной ширины
 static void print_padded_cell(FILE *out, const char *text, int width) {
     int vis_len = utf8_strlen(text);
-    fprintf(out, " %s", text); // Левый отступ + сам текст
+    fprintf(out, " %s", text);
     for (int i = vis_len; i < width; i++) {
-        fputc(' ', out); // Дополняем пробелами до нужной ширины
+        fputc(' ', out);
     }
-    fputc(' ', out); // Правый отступ
+    fputc(' ', out);
 }
 
 // Выводит строку str указанное число раз (нужно для рисования горизонтальных линий рамки)
